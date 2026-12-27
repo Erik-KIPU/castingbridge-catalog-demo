@@ -1432,7 +1432,78 @@ section {
 
 .showcase__title {
   color: var(--black);
-  font-size: clamp(26px, 3.4vw, 44px);
+  max-width: none;
+  font-size: clamp(22px, 2.6vw, 32px);
+}
+
+.showcase__sub {
+  margin-top: 8px;
+}
+
+/* ---------- Casting Bridge Community intro ---------- */
+.community-intro {
+  padding: 36px 0 8px;
+  background: var(--white);
+  border-bottom: 1px solid var(--gray-20);
+}
+
+.community-intro__panel {
+  background: var(--gray-10);
+  border: 1px solid var(--gray-20);
+  border-left: 4px solid var(--red);
+  padding: clamp(28px, 4vw, 44px);
+}
+
+.community-intro__title {
+  max-width: 22ch;
+  margin-top: 4px;
+}
+
+.community-intro__prose {
+  display: grid;
+  gap: 16px;
+  margin-top: 22px;
+  max-width: 72ch;
+}
+
+.community-intro__prose .lead {
+  color: var(--black);
+  font-size: 17px;
+  line-height: 1.65;
+}
+
+.community-intro__prose p {
+  color: var(--text-2);
+  line-height: 1.65;
+}
+
+.community-intro__stats {
+  list-style: none;
+  margin: 28px 0 0;
+  padding: 20px 0 0;
+  border-top: 1px solid var(--gray-20);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px 32px;
+}
+
+.community-intro__stats li {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  color: var(--text-2);
+}
+
+.community-intro__stats svg {
+  color: var(--red);
+  flex: none;
+}
+
+.community-intro__stats strong {
+  color: var(--black);
+  font-family: var(--display);
+  font-size: 16px;
 }
 
 .showcase__actions {

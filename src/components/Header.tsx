@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion';
-import { Globe2, LayoutGrid, Moon, Sun } from 'lucide-react';
+import { Home, LayoutGrid, Moon, Sun } from 'lucide-react';
 import type { Theme } from '../hooks/useTheme';
 
 export type AppView = 'home' | 'catalog';
@@ -48,8 +48,8 @@ export function Header({
             className={`nav__tab ${activeView === 'home' ? 'is-active' : ''}`}
             onClick={() => onChangeView('home')}
           >
-            <Globe2 size={15} />
-            <span>Home · Map</span>
+            <Home size={15} />
+            <span>Home</span>
           </button>
           <button
             type="button"
@@ -80,9 +80,9 @@ export function Header({
           onClick={() => onChangeView(activeView === 'home' ? 'catalog' : 'home')}
         >
           <span className="full">
-            {activeView === 'home' ? 'Browse all profiles' : 'Back to world map'}
+            {activeView === 'home' ? 'Browse all profiles' : 'Back to home'}
           </span>
-          <span className="short">{activeView === 'home' ? 'Catalog' : 'Map'}</span>
+          <span className="short">{activeView === 'home' ? 'Catalog' : 'Home'}</span>
         </button>
       </div>
     </motion.header>

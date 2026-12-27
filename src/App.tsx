@@ -1,10 +1,11 @@
 import { useCallback, useEffect, useMemo, useState } from 'react';
 import { AnimatePresence, LayoutGroup, motion } from 'framer-motion';
-import { ArrowLeft, ArrowRight, Globe2, RotateCcw, Users } from 'lucide-react';
+import { ArrowLeft, ArrowRight, RotateCcw, Users } from 'lucide-react';
 import participantsData from './data/participants.json';
 import type { Participant } from './types/participant';
 import { BrandDefs } from './components/BrandDefs';
 import { Header, type AppView } from './components/Header';
+import { CommunityIntro } from './components/CommunityIntro';
 import { GlobeShowcase } from './components/GlobeShowcase';
 import { FilterBar, type SortMode } from './components/FilterBar';
 import { ParticipantCard } from './components/ParticipantCard';
@@ -238,7 +239,7 @@ export function App() {
       ? `${activeParticipant.name} — Casting Bridge`
       : view === 'catalog'
       ? 'Talent catalog — Casting Bridge'
-      : 'Casting Bridge — Talents on the world map';
+      : 'Casting Bridge — Community catalog';
   }, [activeParticipant, view]);
 
   // Featured 4 profiles with showreels/awards on main page bottom teaser
@@ -266,9 +267,14 @@ export function App() {
       <main>
         {view === 'home' ? (
           <>
+            <CommunityIntro
+              participantCount={participants.length}
+              countryCount={allCountries.length}
+              languageCount={allLanguages.length}
+            />
+
             <GlobeShowcase
               participants={participants}
-              totalCountries={allCountries.length}
               onSelectParticipant={handleOpenProfile}
               onOpenCatalog={(c) => handleOpenCatalogFromGlobe(c)}
             />
@@ -316,8 +322,7 @@ export function App() {
                     onClick={() => handleChangeView('home')}
                   >
                     <ArrowLeft size={14} />
-                    <Globe2 size={14} />
-                    <span>Back to 3D world map</span>
+                    <span>Back to home</span>
                   </button>
                   <h1 className="h2">
                     Participant <span className="red">catalog</span>

@@ -16,7 +16,6 @@ import { PortraitImage } from './PortraitImage';
 
 interface GlobeShowcaseProps {
   participants: Participant[];
-  totalCountries: number;
   onSelectParticipant: (participant: Participant) => void;
   onOpenCatalog: (country?: string) => void;
 }
@@ -70,7 +69,6 @@ function getInitials(name: string): string {
 
 export function GlobeShowcase({
   participants,
-  totalCountries,
   onSelectParticipant,
   onOpenCatalog,
 }: GlobeShowcaseProps) {
@@ -532,17 +530,16 @@ export function GlobeShowcase({
   }, [isExpandedMode, expandedHubId, pins, selectedHubId, stageSize.width, stageSize.height]);
 
   return (
-    <section className="showcase" aria-label="Interactive 3D globe of participants">
+    <section className="showcase" aria-label="Casting Bridge community overview">
       <div className="wrap">
         <div className="showcase__top">
           <div>
-            <p className="crumb">
-              {pluralEn(participants.length, 'participant')} ·{' '}
-              {pluralEn(totalCountries, 'country')} · {pluralEn(hubs.length, 'city')}
+            <p className="crumb">Member locations</p>
+            <h2 className="h2 showcase__title">Explore by city</h2>
+            <p className="showcase__sub small muted">
+              {pluralEn(participants.length, 'participant')} across{' '}
+              {pluralEn(hubs.length, 'city hub', 'city hubs')}
             </p>
-            <h1 className="h1 showcase__title">
-              Talents <span className="red">on the world map</span>
-            </h1>
           </div>
 
           <div className="showcase__actions">
