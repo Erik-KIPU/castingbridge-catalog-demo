@@ -10,6 +10,7 @@ import { FilterBar, type SortMode } from './components/FilterBar';
 import { ParticipantCard } from './components/ParticipantCard';
 import { ParticipantModal } from './components/ParticipantModal';
 import { Footer } from './components/Footer';
+import { useTheme } from './hooks/useTheme';
 
 const participants = participantsData as Participant[];
 
@@ -57,6 +58,7 @@ function buildSearchString(state: {
 }
 
 export function App() {
+  const { theme, toggleTheme } = useTheme();
   const initial = useMemo(() => readUrlState(), []);
   const [view, setView] = useState<AppView>(initial.view);
   const [query, setQuery] = useState(initial.q);
@@ -235,8 +237,8 @@ export function App() {
     document.title = activeParticipant
       ? `${activeParticipant.name} — Casting Bridge`
       : view === 'catalog'
-      ? 'Каталог участников — Casting Bridge'
-      : 'Casting Bridge — Таланты на карте мира';
+      ? 'Talent catalog — Casting Bridge'
+      : 'Casting Bridge — Talents on the world map';
   }, [activeParticipant, view]);
 
   // Featured 4 profiles with showreels/awards on main page bottom teaser
@@ -256,6 +258,8 @@ export function App() {
         activeView={view}
         shownCount={filteredParticipants.length}
         totalCount={participants.length}
+        theme={theme}
+        onToggleTheme={toggleTheme}
         onChangeView={handleChangeView}
       />
 
@@ -273,9 +277,9 @@ export function App() {
               <div className="wrap">
                 <div className="home-featured__head">
                   <div>
-                    <p className="crumb">Анкеты участников</p>
+                    <p className="crumb">Participant profiles</p>
                     <h2 className="h2">
-                      Каталог <span className="red">Casting Bridge</span>
+                      <span className="red">Casting Bridge</span> catalog
                     </h2>
                   </div>
                   <button
@@ -283,7 +287,7 @@ export function App() {
                     className="btn btn--primary ch"
                     onClick={() => handleOpenCatalogFromGlobe()}
                   >
-                    <span>Смотреть все {participants.length} анкет</span>
+                    <span>View all {participants.length} profiles</span>
                     <ArrowRight size={16} />
                   </button>
                 </div>
@@ -313,10 +317,10 @@ export function App() {
                   >
                     <ArrowLeft size={14} />
                     <Globe2 size={14} />
-                    <span>Вернуться к 3D-карте мира</span>
+                    <span>Back to 3D world map</span>
                   </button>
                   <h1 className="h2">
-                    Каталог <span className="red">участников</span>
+                    Participant <span className="red">catalog</span>
                   </h1>
                 </div>
               </div>
@@ -348,11 +352,11 @@ export function App() {
                   transition={{ duration: 0.3 }}
                 >
                   <Users size={36} className="empty-state__icon" aria-hidden="true" />
-                  <h3 className="h3">Совпадений не найдено</h3>
-                  <p className="muted">Попробуйте изменить параметры или сбросить фильтр.</p>
+                  <h3 className="h3">No matches found</h3>
+                  <p className="muted">Try adjusting your filters or reset them.</p>
                   <button type="button" className="btn btn--primary ch" onClick={handleReset}>
                     <RotateCcw size={15} />
-                    <span>Сбросить фильтры</span>
+                    <span>Reset filters</span>
                   </button>
                 </motion.div>
               ) : (

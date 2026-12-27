@@ -57,6 +57,10 @@ const HUB_CONNECTIONS: [string, string][] = [
   ['Berlin, Germany', 'Meppel, Netherlands'],
 ];
 
+function pluralEn(count: number, singular: string, plural = `${singular}s`): string {
+  return `${count} ${count === 1 ? singular : plural}`;
+}
+
 function getInitials(name: string): string {
   const parts = name.trim().split(/\s+/).filter(Boolean);
   if (parts.length === 0) return 'CB';
@@ -231,7 +235,6 @@ export function GlobeShowcase({
       const cy = height / 2;
       const baseRadius = Math.min(width, height) * 0.39;
       const r = baseRadius * v.zoom;
-
       const projection = geoOrthographic()
         .scale(r)
         .translate([cx, cy])
@@ -250,7 +253,7 @@ export function GlobeShowcase({
       ctx.arc(cx, cy, r * 1.14, 0, Math.PI * 2);
       ctx.fill();
 
-      // Light porcelain sphere
+      // Light porcelain sphere (same in light and dark site theme)
       const sphereGrad = ctx.createRadialGradient(cx - r * 0.3, cy - r * 0.3, r * 0.08, cx, cy, r);
       sphereGrad.addColorStop(0, '#FFFFFF');
       sphereGrad.addColorStop(0.68, '#F3F4F6');
@@ -529,15 +532,16 @@ export function GlobeShowcase({
   }, [isExpandedMode, expandedHubId, pins, selectedHubId, stageSize.width, stageSize.height]);
 
   return (
-    <section className="showcase" aria-label="Интерактивный 3D-глобус участников">
+    <section className="showcase" aria-label="Interactive 3D globe of participants">
       <div className="wrap">
         <div className="showcase__top">
           <div>
             <p className="crumb">
-              {participants.length} участников · {totalCountries} стран · {hubs.length} городов
+              {pluralEn(participants.length, 'participant')} ·{' '}
+              {pluralEn(totalCountries, 'country')} · {pluralEn(hubs.length, 'city')}
             </p>
             <h1 className="h1 showcase__title">
-              Таланты <span className="red">на карте мира</span>
+              Talents <span className="red">on the world map</span>
             </h1>
           </div>
 
@@ -547,7 +551,7 @@ export function GlobeShowcase({
               className="btn btn--primary ch"
               onClick={() => onOpenCatalog()}
             >
-              <span>Весь каталог ({participants.length})</span>
+              <span>Full catalog ({participants.length})</span>
               <ArrowRight size={16} />
             </button>
           </div>
@@ -610,7 +614,7 @@ export function GlobeShowcase({
                     }}
                     onMouseEnter={() => setHoveredHubId(hub.id)}
                     onMouseLeave={() => setHoveredHubId(null)}
-                    aria-label={`${hub.label}: ${hub.participants.length} участников`}
+                    aria-label={`${hub.label}: ${pluralEn(hub.participants.length, 'participant')}`}
                   >
                     <span className="globe-pin__pulse" aria-hidden="true" />
                     <span className="globe-pin__dot">
@@ -664,7 +668,7 @@ export function GlobeShowcase({
                         setSelectedHubId(item.hubId);
                         onSelectParticipant(item.person);
                       }}
-                      aria-label={`Открыть анкету: ${item.person.name}`}
+                      aria-label={`Open profile: ${item.person.name}`}
                     >
                       <span className="globe-person-pin__avatar">
                         <span className="globe-person-pin__initials">
@@ -694,15 +698,10 @@ export function GlobeShowcase({
                 >
                   <div className="spotlight__head">
                     <div>
-                      <span className="spotlight__eyebrow">Выбранная локация</span>
+                      <span className="spotlight__eyebrow">Selected location</span>
                       <h2 className="spotlight__city">{selectedHub.label}</h2>
                       <span className="spotlight__coords">
-                        {selectedHub.participants.length}{' '}
-                        {selectedHub.participants.length === 1
-                          ? 'участник'
-                          : selectedHub.participants.length < 5
-                          ? 'участника'
-                          : 'участников'}
+                        {pluralEn(selectedHub.participants.length, 'participant')}
                       </span>
                     </div>
                     <button
@@ -710,7 +709,7 @@ export function GlobeShowcase({
                       className="spotlight__back"
                       onClick={handleResetView}
                     >
-                      Все города
+                      All cities
                     </button>
                   </div>
 
@@ -739,7 +738,7 @@ export function GlobeShowcase({
                             {hasVideo && (
                               <span className="spot-card__tag">
                                 <Video size={11} />
-                                {person.mediaSectionTitle === 'Showreel' ? 'Showreel' : 'Видео'}
+                                {person.mediaSectionTitle === 'Showreel' ? 'Showreel' : 'Video'}
                               </span>
                             )}
                           </div>
@@ -754,7 +753,7 @@ export function GlobeShowcase({
                     className="spotlight__catalog-btn ch"
                     onClick={() => onOpenCatalog(selectedHub.country)}
                   >
-                    <span>Открыть {selectedHub.country} в каталоге</span>
+                    <span>Browse {selectedHub.country} in catalog</span>
                     <ArrowRight size={15} />
                   </button>
                 </motion.div>
@@ -770,9 +769,9 @@ export function GlobeShowcase({
                   <div className="spotlight__head">
                     <div>
                       <span className="spotlight__eyebrow">
-                        <Sparkles size={12} /> Интерактивный обзор
+                        <Sparkles size={12} /> Interactive overview
                       </span>
-                      <h2 className="spotlight__city">Выберите город</h2>
+                      <h2 className="spotlight__city">Choose a city</h2>
                     </div>
                   </div>
 
@@ -800,7 +799,7 @@ export function GlobeShowcase({
           </aside>
         </div>
 
-        <div className="hub-strip" aria-label="Быстрый перелёт по городам">
+        <div className="hub-strip" aria-label="Quick jump between cities">
           {hubs.slice(0, 10).map((hub) => (
             <button
               key={hub.id}

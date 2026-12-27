@@ -103,10 +103,10 @@ export function ParticipantModal({
                   className="modal-nav-btn"
                   onClick={onPrev}
                   disabled={totalFiltered <= 1}
-                  aria-label="Предыдущий участник"
+                  aria-label="Previous participant"
                 >
                   <ChevronLeft size={18} />
-                  <span>Предыдущий</span>
+                  <span>Previous</span>
                 </button>
                 <span className="modal-topbar__counter">
                   {currentIndex + 1} / {totalFiltered}
@@ -116,9 +116,9 @@ export function ParticipantModal({
                   className="modal-nav-btn"
                   onClick={onNext}
                   disabled={totalFiltered <= 1}
-                  aria-label="Следующий участник"
+                  aria-label="Next participant"
                 >
-                  <span>Следующий</span>
+                  <span>Next</span>
                   <ChevronRight size={18} />
                 </button>
               </div>
@@ -127,7 +127,7 @@ export function ParticipantModal({
                 type="button"
                 className="modal-close"
                 onClick={onClose}
-                aria-label="Закрыть профиль"
+                aria-label="Close profile"
               >
                 <X size={20} />
               </button>
@@ -161,22 +161,22 @@ export function ParticipantModal({
                       target="_blank"
                       rel="noopener noreferrer"
                       className="modal-photo-drive-link"
-                      title="Открыть оригинал фото на Google Drive"
+                      title="Open original photo on Google Drive"
                     >
-                      Оригинал фото <ExternalLink size={12} />
+                      Original photo <ExternalLink size={12} />
                     </a>
                   )}
                 </div>
 
                 {participant.photos.length > 1 && (
-                  <div className="modal-thumbs" aria-label="Фотографии участника">
+                  <div className="modal-thumbs" aria-label="Participant photos">
                     {participant.photos.map((photo, idx) => (
                       <button
                         key={photo.id}
                         type="button"
                         className={`modal-thumb ${idx === activePhotoIndex ? 'is-active' : ''}`}
                         onClick={() => setActivePhotoIndex(idx)}
-                        aria-label={`Фотография ${idx + 1}`}
+                        aria-label={`Photo ${idx + 1}`}
                       >
                         <PortraitImage photo={photo} name={participant.name} />
                       </button>
@@ -187,7 +187,7 @@ export function ParticipantModal({
                 {/* Contact & Representative */}
                 {(participant.contactEmail || participant.representative) && (
                   <div className="modal-contact-card">
-                    <p className="modal-section-eyebrow">Связаться с участником</p>
+                    <p className="modal-section-eyebrow">Contact participant</p>
 
                     {participant.contactEmail && (
                       <div className="modal-contact-actions">
@@ -198,16 +198,16 @@ export function ParticipantModal({
                           className="btn btn--primary ch modal-email-btn"
                         >
                           <Mail size={15} />
-                          <span>Написать на Email</span>
+                          <span>Send email</span>
                         </a>
                         <button
                           type="button"
                           className="modal-copy-btn"
                           onClick={() => handleCopyEmail(participant.contactEmail!)}
-                          title="Скопировать email"
+                          title="Copy email"
                         >
                           {copiedEmail ? <Check size={15} /> : <Copy size={15} />}
-                          <span>{copiedEmail ? 'Скопировано' : participant.contactEmail}</span>
+                          <span>{copiedEmail ? 'Copied' : participant.contactEmail}</span>
                         </button>
                       </div>
                     )}
@@ -216,7 +216,7 @@ export function ParticipantModal({
                       <div className="modal-rep-row">
                         <UserCheck size={15} />
                         <span>
-                          Представитель:{' '}
+                          Representative:{' '}
                           <strong>
                             {participant.representative.name || participant.representative.contact}
                           </strong>
@@ -232,7 +232,7 @@ export function ParticipantModal({
                 {/* External Links */}
                 {participant.links.length > 0 && (
                   <div className="modal-links-card">
-                    <p className="modal-section-eyebrow">Профессиональные ссылки</p>
+                    <p className="modal-section-eyebrow">Professional links</p>
                     <div className="modal-links-list">
                       {participant.links.map((link, idx) => (
                         <a
@@ -273,7 +273,7 @@ export function ParticipantModal({
                   <section className="modal-block">
                     <h3 className="modal-block__title">
                       <Languages size={17} aria-hidden="true" />
-                      <span>Языки и уровень владения</span>
+                      <span>Languages & proficiency</span>
                     </h3>
                     <div className="modal-pills">
                       {participant.languages.map((lang) => (
@@ -289,7 +289,7 @@ export function ParticipantModal({
                 {/* Bio */}
                 {participant.bio && (
                   <section className="modal-block">
-                    <h3 className="modal-block__title">О себе</h3>
+                    <h3 className="modal-block__title">About</h3>
                     <p className="modal-prose">{participant.bio}</p>
                   </section>
                 )}
@@ -299,7 +299,7 @@ export function ParticipantModal({
                   <section className="modal-block">
                     <h3 className="modal-block__title">
                       <Film size={17} aria-hidden="true" />
-                      <span>Ключевые проекты и роли</span>
+                      <span>Selected projects & roles</span>
                     </h3>
                     <ul className="modal-list">
                       {participant.projects.map((proj, i) => (
@@ -318,7 +318,7 @@ export function ParticipantModal({
                   <section className="modal-block">
                     <h3 className="modal-block__title">
                       <GraduationCap size={17} aria-hidden="true" />
-                      <span>Профессиональное образование</span>
+                      <span>Training & education</span>
                     </h3>
                     <ul className="modal-list">
                       {participant.education.map((edu, i) => (
@@ -333,7 +333,7 @@ export function ParticipantModal({
                   <section className="modal-block">
                     <h3 className="modal-block__title">
                       <Award size={17} aria-hidden="true" />
-                      <span>Награды и номинации</span>
+                      <span>Awards & nominations</span>
                     </h3>
                     <ul className="modal-list modal-list--awards">
                       {participant.awards.map((award, i) => (
@@ -348,7 +348,7 @@ export function ParticipantModal({
                   <section className="modal-block">
                     <h3 className="modal-block__title">
                       <Sparkles size={17} aria-hidden="true" />
-                      <span>Навыки и направления работы</span>
+                      <span>Skills & specializations</span>
                     </h3>
                     <div className="modal-pills">
                       {participant.skills.map((skill, i) => (

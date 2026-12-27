@@ -7,9 +7,9 @@ export function Footer() {
             <use href="#cb-mark" />
           </svg>
           <div>
-            <p className="footer__title">Casting Bridge — Каталог участников (Демо)</p>
+            <p className="footer__title">Casting Bridge — Talent Catalog (Demo)</p>
             <p className="footer__sub">
-              Автономная демонстрационная страница. Не привязана к продакшен-сайту.
+              Standalone demo page. Not connected to the production website.
             </p>
           </div>
         </div>

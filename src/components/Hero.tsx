@@ -23,22 +23,22 @@ export function Hero({
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
         >
-          <p className="crumb">Международный каталог талантов · Демо</p>
+          <p className="crumb">International talent catalog · Demo</p>
           <h1 className="h1">
-            Участники <span className="red">Casting Bridge</span> для международных проектов
+            <span className="red">Casting Bridge</span> participants for global projects
           </h1>
           <p className="lead">
-            Актёры, режиссёры, сценаристы и продюсеры с опытом работы на европейских, британских,
-            американских и русскоязычных площадках. Выбирайте по профессии, стране и рабочим
-            языкам.
+            Actors, directors, writers, and producers with experience across European, British,
+            American, and Russian-speaking markets. Filter by profession, country, and working
+            languages.
           </p>
           <div className="hero__actions">
             <button type="button" className="btn btn--primary ch" onClick={onExplore}>
-              Смотреть каталог
+              Browse catalog
               <ArrowDownRight size={17} strokeWidth={2.2} />
             </button>
             <span className="hero__hint small muted">
-              Нажмите на любую карточку, чтобы открыть полную анкету и showreel
+              Click any card to open a full profile and showreel
             </span>
           </div>
         </motion.div>
@@ -64,21 +64,21 @@ export function Hero({
             <div className="hero-stats">
               <div className="hero-stat">
                 <span className="hero-stat__num">{totalParticipants}</span>
-                <span className="hero-stat__label">анкет участников</span>
+                <span className="hero-stat__label">participant profiles</span>
               </div>
               <div className="hero-stat">
                 <span className="hero-stat__num">{totalCountries}</span>
-                <span className="hero-stat__label">стран проживания</span>
+                <span className="hero-stat__label">countries of residence</span>
               </div>
               <div className="hero-stat">
                 <span className="hero-stat__num">{totalLanguages}</span>
-                <span className="hero-stat__label">рабочих языков</span>
+                <span className="hero-stat__label">working languages</span>
               </div>
             </div>
 
             <p className="hero-panel__note">
-              Профили содержат образование, награды, навыки, шоурилы и проверенные ссылки на
-              международные кастинг-платформы.
+              Profiles include education, awards, skills, showreels, and verified links to
+              international casting platforms.
             </p>
           </div>
         </motion.div>

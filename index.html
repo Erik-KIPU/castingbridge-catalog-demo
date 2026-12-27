@@ -1,13 +1,23 @@
 <!doctype html>
-<html lang="ru">
+<html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Casting Bridge — Каталог участников (Демо)</title>
+    <title>Casting Bridge — Talent Catalog (Demo)</title>
     <meta
       name="description"
-      content="Международный каталог актёров и профессионалов киноиндустрии Casting Bridge. Поиск по имени, профессии, стране и языкам."
+      content="International catalog of actors and film professionals from Casting Bridge. Search by name, profession, country, and languages."
     />
+    <script>
+      (function () {
+        var key = 'cb-theme';
+        var theme = localStorage.getItem(key);
+        if (theme !== 'light' && theme !== 'dark') {
+          theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        }
+        document.documentElement.setAttribute('data-theme', theme);
+      })();
+    </script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link

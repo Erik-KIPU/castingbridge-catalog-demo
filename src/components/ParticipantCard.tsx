@@ -40,7 +40,7 @@ export function ParticipantCard({ participant, index, onSelect }: ParticipantCar
         type="button"
         className="talent-card__trigger"
         onClick={() => onSelect(participant)}
-        aria-label={`Открыть профиль: ${participant.name}`}
+        aria-label={`Open profile: ${participant.name}`}
       >
         <div className="talent-card__portrait">
           <PortraitImage photo={participant.photos[0]} name={participant.name} priority={index < 4} />
@@ -55,18 +55,18 @@ export function ParticipantCard({ participant, index, onSelect }: ParticipantCar
             {hasVideo && (
               <span className="talent-badge talent-badge--red">
                 <Play size={11} fill="currentColor" aria-hidden="true" />
-                {participant.mediaSectionTitle === 'Showreel' ? 'Showreel' : 'Видео'}
+                {participant.mediaSectionTitle === 'Showreel' ? 'Showreel' : 'Video'}
               </span>
             )}
             {participant.awards.length > 0 && (
-              <span className="talent-badge talent-badge--dark" title="Есть награды и номинации">
+              <span className="talent-badge talent-badge--dark" title="Awards and nominations">
                 <Award size={12} aria-hidden="true" />
               </span>
             )}
           </div>
 
           <div className="talent-card__hover-cta" aria-hidden="true">
-            <span>Открыть профиль</span>
+            <span>Open profile</span>
             <ArrowUpRight size={16} />
           </div>
         </div>
@@ -86,7 +86,7 @@ export function ParticipantCard({ participant, index, onSelect }: ParticipantCar
 
           {participant.representative?.contact && (
             <p className="talent-card__rep">
-              Агент: {participant.representative.name ? `${participant.representative.name} · ` : ''}
+              Agent: {participant.representative.name ? `${participant.representative.name} · ` : ''}
               {participant.representative.contact}
             </p>
           )}

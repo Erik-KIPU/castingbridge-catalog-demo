@@ -46,28 +46,28 @@ export function FilterBar({
   if (query.trim()) {
     activeChips.push({
       key: 'query',
-      label: `Поиск: «${query.trim()}»`,
+      label: `Search: "${query.trim()}"`,
       clear: () => onQueryChange(''),
     });
   }
   if (profession) {
     activeChips.push({
       key: 'profession',
-      label: `Профессия: ${profession}`,
+      label: `Profession: ${profession}`,
       clear: () => onProfessionChange(''),
     });
   }
   if (country) {
     activeChips.push({
       key: 'country',
-      label: `Страна: ${country}`,
+      label: `Country: ${country}`,
       clear: () => onCountryChange(''),
     });
   }
   if (language) {
     activeChips.push({
       key: 'language',
-      label: `Язык: ${language}`,
+      label: `Language: ${language}`,
       clear: () => onLanguageChange(''),
     });
   }
@@ -81,15 +81,15 @@ export function FilterBar({
             type="search"
             value={query}
             onChange={(e) => onQueryChange(e.target.value)}
-            placeholder="Поиск по имени и фамилии..."
-            aria-label="Поиск участника по имени и фамилии"
+            placeholder="Search by first or last name..."
+            aria-label="Search participants by name"
           />
           {query && (
             <button
               type="button"
               className="filter-clear-input"
               onClick={() => onQueryChange('')}
-              aria-label="Очистить поиск"
+              aria-label="Clear search"
             >
               <X size={15} />
             </button>
@@ -97,13 +97,13 @@ export function FilterBar({
         </div>
 
         <label className="filter-field">
-          <span className="filter-field__label">Профессия</span>
+          <span className="filter-field__label">Profession</span>
           <select
             value={profession}
             onChange={(e) => onProfessionChange(e.target.value)}
-            aria-label="Фильтр по профессии"
+            aria-label="Filter by profession"
           >
-            <option value="">Все профессии</option>
+            <option value="">All professions</option>
             {professions.map((item) => (
               <option key={item} value={item}>
                 {item}
@@ -113,13 +113,13 @@ export function FilterBar({
         </label>
 
         <label className="filter-field">
-          <span className="filter-field__label">Страна</span>
+          <span className="filter-field__label">Country</span>
           <select
             value={country}
             onChange={(e) => onCountryChange(e.target.value)}
-            aria-label="Фильтр по стране проживания"
+            aria-label="Filter by country of residence"
           >
-            <option value="">Все страны</option>
+            <option value="">All countries</option>
             {countries.map((item) => (
               <option key={item} value={item}>
                 {item}
@@ -129,13 +129,13 @@ export function FilterBar({
         </label>
 
         <label className="filter-field">
-          <span className="filter-field__label">Язык</span>
+          <span className="filter-field__label">Language</span>
           <select
             value={language}
             onChange={(e) => onLanguageChange(e.target.value)}
-            aria-label="Фильтр по языку"
+            aria-label="Filter by language"
           >
-            <option value="">Все языки</option>
+            <option value="">All languages</option>
             {languages.map((item) => (
               <option key={item} value={item}>
                 {item}
@@ -145,15 +145,15 @@ export function FilterBar({
         </label>
 
         <label className="filter-field filter-field--sort">
-          <span className="filter-field__label">Сортировка</span>
+          <span className="filter-field__label">Sort</span>
           <select
             value={sortBy}
             onChange={(e) => onSortChange(e.target.value as SortMode)}
-            aria-label="Сортировка каталога"
+            aria-label="Catalog sort order"
           >
-            <option value="default">По анкетам</option>
-            <option value="languages">Больше языков</option>
-            <option value="video">Сначала с видео</option>
+            <option value="default">Default order</option>
+            <option value="languages">Most languages</option>
+            <option value="video">Video first</option>
           </select>
         </label>
       </div>
@@ -162,7 +162,7 @@ export function FilterBar({
         <div className="filter-meta__count">
           <SlidersHorizontal size={14} aria-hidden="true" />
           <span>
-            Найдено <strong>{shownCount}</strong> из {totalCount} участников
+            Showing <strong>{shownCount}</strong> of {totalCount} participants
           </span>
         </div>
 
@@ -181,7 +181,7 @@ export function FilterBar({
                   type="button"
                   className="filter-chip"
                   onClick={chip.clear}
-                  title="Убрать фильтр"
+                  title="Remove filter"
                 >
                   <span>{chip.label}</span>
                   <X size={13} aria-hidden="true" />
@@ -194,7 +194,7 @@ export function FilterBar({
         {hasFilters && (
           <button type="button" className="filter-reset" onClick={onReset}>
             <RotateCcw size={14} aria-hidden="true" />
-            Сбросить фильтры
+            Reset filters
           </button>
         )}
       </div>
