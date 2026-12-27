@@ -1,5 +1,22 @@
 import { motion } from 'framer-motion';
-import { Users, Languages, Clapperboard } from 'lucide-react';
+import { Users, Languages, Clapperboard, Home } from 'lucide-react';
+
+const TURNKEY_HOME_IMAGES = [
+  {
+    src: 'images/community/turnkey-home-forest.jpg',
+    alt: 'Modern turnkey home surrounded by pine forest — architectural visualization',
+    caption: 'Forest residence',
+  },
+  {
+    src: 'images/community/turnkey-home-villa.jpg',
+    alt: 'Contemporary turnkey villa with stone and wood facade — architectural visualization',
+    caption: 'Premium villa',
+  },
+] as const;
+
+function assetUrl(path: string) {
+  return `${import.meta.env.BASE_URL}${path}`;
+}
 
 interface CommunityIntroProps {
   participantCount: number;
@@ -61,6 +78,34 @@ export function CommunityIntro({
               </span>
             </li>
           </ul>
+
+          <motion.div
+            className="community-directions"
+            initial={{ opacity: 0, y: 10 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.4, delay: 0.12 }}
+          >
+            <div className="community-directions__head">
+              <p className="community-directions__eyebrow">
+                <Home size={14} aria-hidden="true" />
+                Community direction
+              </p>
+              <h2 className="h3 community-directions__title">Turnkey homes</h2>
+              <p className="small muted community-directions__sub">
+                End-to-end residential projects — from concept and architecture to a finished home
+                ready to move in.
+              </p>
+            </div>
+
+            <div className="community-directions__gallery">
+              {TURNKEY_HOME_IMAGES.map((image) => (
+                <figure key={image.src} className="community-directions__figure ch">
+                  <img src={assetUrl(image.src)} alt={image.alt} loading="lazy" decoding="async" />
+                  <figcaption className="community-directions__caption">{image.caption}</figcaption>
+                </figure>
+              ))}
+            </div>
+          </motion.div>
         </motion.div>
       </div>
     </section>
