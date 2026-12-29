@@ -1,6 +1,6 @@
 import { motion } from 'framer-motion';
-import { Home, LayoutGrid, Moon, Sun } from 'lucide-react';
-import type { Theme } from '../hooks/useTheme';
+import { Home, LayoutGrid } from 'lucide-react';
+import { useNavigate } from 'react-router-dom';
 
 export type AppView = 'home' | 'catalog';
 
@@ -8,8 +8,6 @@ interface HeaderProps {
   activeView: AppView;
   shownCount: number;
   totalCount: number;
-  theme: Theme;
-  onToggleTheme: () => void;
   onChangeView: (view: AppView) => void;
 }
 
@@ -17,11 +15,9 @@ export function Header({
   activeView,
   shownCount,
   totalCount,
-  theme,
-  onToggleTheme,
   onChangeView,
 }: HeaderProps) {
-  const isDark = theme === 'dark';
+  const navigate = useNavigate();
 
   return (
     <motion.header
@@ -34,7 +30,7 @@ export function Header({
         <button
           type="button"
           className="logo logo-btn"
-          onClick={() => onChangeView('home')}
+          onClick={() => navigate('/')}
           aria-label="Casting Bridge — Home"
         >
           <svg viewBox="0 0 879.89 165.54" aria-hidden="true">
@@ -66,12 +62,10 @@ export function Header({
 
         <button
           type="button"
-          className="theme-toggle ch"
-          onClick={onToggleTheme}
-          aria-label={isDark ? 'Switch to light theme' : 'Switch to dark theme'}
-          title={isDark ? 'Light theme' : 'Dark theme'}
+          className="nav__eco"
+          onClick={() => navigate('/lab')}
         >
-          {isDark ? <Sun size={18} aria-hidden="true" /> : <Moon size={18} aria-hidden="true" />}
+          Casting Bridge LAB →
         </button>
 
         <button

@@ -59,7 +59,7 @@ function buildSearchString(state: {
 }
 
 export function App() {
-  const { theme, toggleTheme } = useTheme();
+  useTheme();
   const initial = useMemo(() => readUrlState(), []);
   const [view, setView] = useState<AppView>(initial.view);
   const [query, setQuery] = useState(initial.q);
@@ -259,8 +259,6 @@ export function App() {
         activeView={view}
         shownCount={filteredParticipants.length}
         totalCount={participants.length}
-        theme={theme}
-        onToggleTheme={toggleTheme}
         onChangeView={handleChangeView}
       />
 

@@ -4,35 +4,28 @@ export type Theme = 'light' | 'dark';
 
 const STORAGE_KEY = 'cb-theme';
 
-function getSystemTheme(): Theme {
-  if (typeof window === 'undefined') return 'light';
-  return window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
-}
-
 export function readStoredTheme(): Theme {
-  if (typeof window === 'undefined') return 'light';
-  const stored = localStorage.getItem(STORAGE_KEY);
-  return stored === 'light' || stored === 'dark' ? stored : getSystemTheme();
+  return 'light';
 }
 
-export function applyTheme(theme: Theme) {
-  document.documentElement.setAttribute('data-theme', theme);
-  localStorage.setItem(STORAGE_KEY, theme);
+export function applyTheme(_theme: Theme) {
+  document.documentElement.setAttribute('data-theme', 'light');
+  localStorage.setItem(STORAGE_KEY, 'light');
 }
 
 export function useTheme() {
-  const [theme, setThemeState] = useState<Theme>(() => readStoredTheme());
+  const [theme] = useState<Theme>('light');
 
   useEffect(() => {
-    applyTheme(theme);
-  }, [theme]);
+    applyTheme('light');
+  }, []);
 
-  const setTheme = useCallback((next: Theme) => {
-    setThemeState(next);
+  const setTheme = useCallback((_next: Theme) => {
+    applyTheme('light');
   }, []);
 
   const toggleTheme = useCallback(() => {
-    setThemeState((prev) => (prev === 'light' ? 'dark' : 'light'));
+    applyTheme('light');
   }, []);
 
   return { theme, setTheme, toggleTheme };

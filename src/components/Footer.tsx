@@ -1,3 +1,5 @@
+import { Link } from 'react-router-dom';
+
 export function Footer() {
   return (
     <footer className="footer">
@@ -15,14 +17,9 @@ export function Footer() {
         </div>
 
         <div className="footer__meta">
-          <a
-            href="https://castingbridgelab.com/"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="footer__link"
-          >
-            castingbridgelab.com ↗
-          </a>
+          <Link to="/lab" className="footer__link">
+            Casting Bridge LAB →
+          </Link>
           <span className="footer__copy">© 2026 Casting Bridge</span>
         </div>
       </div>

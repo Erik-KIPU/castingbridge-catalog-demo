@@ -1,0 +1,558 @@
+{
+  "generatedAt": "2026-12-28T19:59:54.361Z",
+  "sections": [
+    {
+      "id": "lab",
+      "title": "Casting Bridge LAB",
+      "description": "castingbridgelab.com",
+      "pages": [
+        {
+          "id": "https://castingbridgelab.com/",
+          "label": "Casting Bridge LAB — лаборатория международной карьеры в кино",
+          "route": "/lab",
+          "mirrorFile": "mirror/lab/index.html",
+          "sourceUrl": "https://castingbridgelab.com/"
+        },
+        {
+          "id": "https://castingbridgelab.com/privacy/",
+          "label": "Политика обработки персональных данных — Casting Bridge LAB",
+          "route": "/lab/privacy",
+          "mirrorFile": "mirror/lab/privacy/index.html",
+          "sourceUrl": "https://castingbridgelab.com/privacy/"
+        },
+        {
+          "id": "https://castingbridgelab.com/consent/",
+          "label": "Согласие на обработку персональных данных — Casting Bridge LAB",
+          "route": "/lab/consent",
+          "mirrorFile": "mirror/lab/consent/index.html",
+          "sourceUrl": "https://castingbridgelab.com/consent/"
+        },
+        {
+          "id": "https://castingbridgelab.com/cookies/",
+          "label": "Политика cookie — Casting Bridge LAB",
+          "route": "/lab/cookies",
+          "mirrorFile": "mirror/lab/cookies/index.html",
+          "sourceUrl": "https://castingbridgelab.com/cookies/"
+        },
+        {
+          "id": "https://castingbridgelab.com/terms/",
+          "label": "Пользовательское соглашение — Casting Bridge LAB",
+          "route": "/lab/terms",
+          "mirrorFile": "mirror/lab/terms/index.html",
+          "sourceUrl": "https://castingbridgelab.com/terms/"
+        }
+      ]
+    },
+    {
+      "id": "platform",
+      "title": "Casting Bridge",
+      "description": "castingbridge.com",
+      "pages": [
+        {
+          "id": "https://castingbridge.com/page17179469.html",
+          "label": "Casting Bridge (English Version)",
+          "route": "/platform/page17179469.html",
+          "mirrorFile": "mirror/platform/page17179469.html",
+          "sourceUrl": "https://castingbridge.com/page17179469.html"
+        },
+        {
+          "id": "https://castingbridge.com/actresses",
+          "label": "English-Speaking Russian Acting Talents",
+          "route": "/platform/actresses",
+          "mirrorFile": "mirror/platform/actresses/index.html",
+          "sourceUrl": "https://castingbridge.com/actresses"
+        },
+        {
+          "id": "https://castingbridge.com/actors",
+          "label": "English-Speaking Russian Acting Talents",
+          "route": "/platform/actors",
+          "mirrorFile": "mirror/platform/actors/index.html",
+          "sourceUrl": "https://castingbridge.com/actors"
+        },
+        {
+          "id": "https://castingbridge.com/filmmakers",
+          "label": "English-Speaking Russian Acting Talents",
+          "route": "/platform/filmmakers",
+          "mirrorFile": "mirror/platform/filmmakers/index.html",
+          "sourceUrl": "https://castingbridge.com/filmmakers"
+        },
+        {
+          "id": "https://castingbridge.com/communityeng",
+          "label": "Community",
+          "route": "/platform/communityeng",
+          "mirrorFile": "mirror/platform/communityeng/index.html",
+          "sourceUrl": "https://castingbridge.com/communityeng"
+        },
+        {
+          "id": "https://castingbridge.com/contacts",
+          "label": "Contacts",
+          "route": "/platform/contacts",
+          "mirrorFile": "mirror/platform/contacts/index.html",
+          "sourceUrl": "https://castingbridge.com/contacts"
+        },
+        {
+          "id": "https://castingbridge.com/acting_talents_french",
+          "label": "English-Speaking Russian Acting Talents",
+          "route": "/platform/acting_talents_french",
+          "mirrorFile": "mirror/platform/acting_talents_french/index.html",
+          "sourceUrl": "https://castingbridge.com/acting_talents_french"
+        },
+        {
+          "id": "https://castingbridge.com/aboutus_eng",
+          "label": "About Us",
+          "route": "/platform/aboutus_eng",
+          "mirrorFile": "mirror/platform/aboutus_eng/index.html",
+          "sourceUrl": "https://castingbridge.com/aboutus_eng"
+        },
+        {
+          "id": "https://castingbridge.com/rus",
+          "label": "Casting Bridge",
+          "route": "/platform/rus",
+          "mirrorFile": "mirror/platform/rus/index.html",
+          "sourceUrl": "https://castingbridge.com/rus"
+        },
+        {
+          "id": "https://castingbridge.com/community",
+          "label": "Сообщество",
+          "route": "/platform/community",
+          "mirrorFile": "mirror/platform/community/index.html",
+          "sourceUrl": "https://castingbridge.com/community"
+        },
+        {
+          "id": "https://castingbridge.com/actingtalents",
+          "label": "Актеры и актрисы",
+          "route": "/platform/actingtalents",
+          "mirrorFile": "mirror/platform/actingtalents/index.html",
+          "sourceUrl": "https://castingbridge.com/actingtalents"
+        },
+        {
+          "id": "https://castingbridge.com/aboutus",
+          "label": "О нас",
+          "route": "/platform/aboutus",
+          "mirrorFile": "mirror/platform/aboutus/index.html",
+          "sourceUrl": "https://castingbridge.com/aboutus"
+        },
+        {
+          "id": "https://castingbridge.com/philippmogilnitskiy",
+          "label": "Филипп Могильницкий",
+          "route": "/platform/philippmogilnitskiy",
+          "mirrorFile": "mirror/platform/philippmogilnitskiy/index.html",
+          "sourceUrl": "https://castingbridge.com/philippmogilnitskiy"
+        },
+        {
+          "id": "https://castingbridge.com/elenamushkaeva",
+          "label": "Елена Мушкаева",
+          "route": "/platform/elenamushkaeva",
+          "mirrorFile": "mirror/platform/elenamushkaeva/index.html",
+          "sourceUrl": "https://castingbridge.com/elenamushkaeva"
+        },
+        {
+          "id": "https://castingbridge.com/aleksandrkuznetsov",
+          "label": "Александр Кузнецов",
+          "route": "/platform/aleksandrkuznetsov",
+          "mirrorFile": "mirror/platform/aleksandrkuznetsov/index.html",
+          "sourceUrl": "https://castingbridge.com/aleksandrkuznetsov"
+        },
+        {
+          "id": "https://castingbridge.com/intensive",
+          "label": "Продвижение актеров в России и за рубежом",
+          "route": "/platform/intensive",
+          "mirrorFile": "mirror/platform/intensive/index.html",
+          "sourceUrl": "https://castingbridge.com/intensive"
+        },
+        {
+          "id": "https://castingbridge.com/mashalobanova",
+          "label": "Мария Лобанова",
+          "route": "/platform/mashalobanova",
+          "mirrorFile": "mirror/platform/mashalobanova/index.html",
+          "sourceUrl": "https://castingbridge.com/mashalobanova"
+        },
+        {
+          "id": "https://castingbridge.com/dariapisareva",
+          "label": "Дарья Писарева Актриса",
+          "route": "/platform/dariapisareva",
+          "mirrorFile": "mirror/platform/dariapisareva/index.html",
+          "sourceUrl": "https://castingbridge.com/dariapisareva"
+        },
+        {
+          "id": "https://castingbridge.com/anianova",
+          "label": "Актриса Аня Нова",
+          "route": "/platform/anianova",
+          "mirrorFile": "mirror/platform/anianova/index.html",
+          "sourceUrl": "https://castingbridge.com/anianova"
+        },
+        {
+          "id": "https://castingbridge.com/yuliagraut",
+          "label": "Юлия Граут актриса",
+          "route": "/platform/yuliagraut",
+          "mirrorFile": "mirror/platform/yuliagraut/index.html",
+          "sourceUrl": "https://castingbridge.com/yuliagraut"
+        },
+        {
+          "id": "https://castingbridge.com/veraegorova",
+          "label": "Вера Егорова Актриса",
+          "route": "/platform/veraegorova",
+          "mirrorFile": "mirror/platform/veraegorova/index.html",
+          "sourceUrl": "https://castingbridge.com/veraegorova"
+        },
+        {
+          "id": "https://castingbridge.com/miraalbor",
+          "label": "Мира Альбор",
+          "route": "/platform/miraalbor",
+          "mirrorFile": "mirror/platform/miraalbor/index.html",
+          "sourceUrl": "https://castingbridge.com/miraalbor"
+        },
+        {
+          "id": "https://castingbridge.com/dariazueva",
+          "label": "Дарья Зуева",
+          "route": "/platform/dariazueva",
+          "mirrorFile": "mirror/platform/dariazueva/index.html",
+          "sourceUrl": "https://castingbridge.com/dariazueva"
+        },
+        {
+          "id": "https://castingbridge.com/anastasiareshetnikova",
+          "label": "Анастасия Решетникова",
+          "route": "/platform/anastasiareshetnikova",
+          "mirrorFile": "mirror/platform/anastasiareshetnikova/index.html",
+          "sourceUrl": "https://castingbridge.com/anastasiareshetnikova"
+        },
+        {
+          "id": "https://castingbridge.com/lizapaturel",
+          "label": "Лиза Патюрель",
+          "route": "/platform/lizapaturel",
+          "mirrorFile": "mirror/platform/lizapaturel/index.html",
+          "sourceUrl": "https://castingbridge.com/lizapaturel"
+        },
+        {
+          "id": "https://castingbridge.com/marinagrishakova",
+          "label": "Марина Гришакова",
+          "route": "/platform/marinagrishakova",
+          "mirrorFile": "mirror/platform/marinagrishakova/index.html",
+          "sourceUrl": "https://castingbridge.com/marinagrishakova"
+        },
+        {
+          "id": "https://castingbridge.com/reginabikkinina",
+          "label": "Регина Биккинина",
+          "route": "/platform/reginabikkinina",
+          "mirrorFile": "mirror/platform/reginabikkinina/index.html",
+          "sourceUrl": "https://castingbridge.com/reginabikkinina"
+        },
+        {
+          "id": "https://castingbridge.com/alicaklemantovich",
+          "label": "Алиса Клемантович",
+          "route": "/platform/alicaklemantovich",
+          "mirrorFile": "mirror/platform/alicaklemantovich/index.html",
+          "sourceUrl": "https://castingbridge.com/alicaklemantovich"
+        },
+        {
+          "id": "https://castingbridge.com/annaador",
+          "label": "Анна Адор",
+          "route": "/platform/annaador",
+          "mirrorFile": "mirror/platform/annaador/index.html",
+          "sourceUrl": "https://castingbridge.com/annaador"
+        },
+        {
+          "id": "https://castingbridge.com/marielchledowska",
+          "label": "Мариель Хлендовска",
+          "route": "/platform/marielchledowska",
+          "mirrorFile": "mirror/platform/marielchledowska/index.html",
+          "sourceUrl": "https://castingbridge.com/marielchledowska"
+        },
+        {
+          "id": "https://castingbridge.com/yuliagraut_eng",
+          "label": "Yulia Graut ENG",
+          "route": "/platform/yuliagraut_eng",
+          "mirrorFile": "mirror/platform/yuliagraut_eng/index.html",
+          "sourceUrl": "https://castingbridge.com/yuliagraut_eng"
+        },
+        {
+          "id": "https://castingbridge.com/philippmogilnitskiy_eng",
+          "label": "Philipp Mogilnitskiy ENG",
+          "route": "/platform/philippmogilnitskiy_eng",
+          "mirrorFile": "mirror/platform/philippmogilnitskiy_eng/index.html",
+          "sourceUrl": "https://castingbridge.com/philippmogilnitskiy_eng"
+        },
+        {
+          "id": "https://castingbridge.com/elenemushkaeva_eng",
+          "label": "Elene Mushkaeva ENG",
+          "route": "/platform/elenemushkaeva_eng",
+          "mirrorFile": "mirror/platform/elenemushkaeva_eng/index.html",
+          "sourceUrl": "https://castingbridge.com/elenemushkaeva_eng"
+        },
+        {
+          "id": "https://castingbridge.com/lizapaturel_eng",
+          "label": "Liza Paturel ENG",
+          "route": "/platform/lizapaturel_eng",
+          "mirrorFile": "mirror/platform/lizapaturel_eng/index.html",
+          "sourceUrl": "https://castingbridge.com/lizapaturel_eng"
+        },
+        {
+          "id": "https://castingbridge.com/aleksandrkuznetsov_eng",
+          "label": "Aleksandr Kuznetsov ENG",
+          "route": "/platform/aleksandrkuznetsov_eng",
+          "mirrorFile": "mirror/platform/aleksandrkuznetsov_eng/index.html",
+          "sourceUrl": "https://castingbridge.com/aleksandrkuznetsov_eng"
+        },
+        {
+          "id": "https://castingbridge.com/anastasiareshetnikova_eng",
+          "label": "Anastasia Reshetnikova ENG",
+          "route": "/platform/anastasiareshetnikova_eng",
+          "mirrorFile": "mirror/platform/anastasiareshetnikova_eng/index.html",
+          "sourceUrl": "https://castingbridge.com/anastasiareshetnikova_eng"
+        },
+        {
+          "id": "https://castingbridge.com/anianova_eng",
+          "label": "Ania Nova ENG",
+          "route": "/platform/anianova_eng",
+          "mirrorFile": "mirror/platform/anianova_eng/index.html",
+          "sourceUrl": "https://castingbridge.com/anianova_eng"
+        },
+        {
+          "id": "https://castingbridge.com/veraegorova_eng",
+          "label": "Vera Jegorova ENG",
+          "route": "/platform/veraegorova_eng",
+          "mirrorFile": "mirror/platform/veraegorova_eng/index.html",
+          "sourceUrl": "https://castingbridge.com/veraegorova_eng"
+        },
+        {
+          "id": "https://castingbridge.com/dariazueva_eng",
+          "label": "Daria Zueva ENG",
+          "route": "/platform/dariazueva_eng",
+          "mirrorFile": "mirror/platform/dariazueva_eng/index.html",
+          "sourceUrl": "https://castingbridge.com/dariazueva_eng"
+        },
+        {
+          "id": "https://castingbridge.com/marialobanova_eng",
+          "label": "Maria Lobanova ENG",
+          "route": "/platform/marialobanova_eng",
+          "mirrorFile": "mirror/platform/marialobanova_eng/index.html",
+          "sourceUrl": "https://castingbridge.com/marialobanova_eng"
+        },
+        {
+          "id": "https://castingbridge.com/miraalbor_eng",
+          "label": "Mira Albor ENG",
+          "route": "/platform/miraalbor_eng",
+          "mirrorFile": "mirror/platform/miraalbor_eng/index.html",
+          "sourceUrl": "https://castingbridge.com/miraalbor_eng"
+        },
+        {
+          "id": "https://castingbridge.com/marinagrishakova_eng",
+          "label": "Marina Grishakova ENG",
+          "route": "/platform/marinagrishakova_eng",
+          "mirrorFile": "mirror/platform/marinagrishakova_eng/index.html",
+          "sourceUrl": "https://castingbridge.com/marinagrishakova_eng"
+        },
+        {
+          "id": "https://castingbridge.com/reginabikkinina_eng",
+          "label": "Regina Bikkinina ENG",
+          "route": "/platform/reginabikkinina_eng",
+          "mirrorFile": "mirror/platform/reginabikkinina_eng/index.html",
+          "sourceUrl": "https://castingbridge.com/reginabikkinina_eng"
+        },
+        {
+          "id": "https://castingbridge.com/alisaklemantovich_eng",
+          "label": "Alisa Klemantovich ENG",
+          "route": "/platform/alisaklemantovich_eng",
+          "mirrorFile": "mirror/platform/alisaklemantovich_eng/index.html",
+          "sourceUrl": "https://castingbridge.com/alisaklemantovich_eng"
+        },
+        {
+          "id": "https://castingbridge.com/annaador_eng",
+          "label": "Anna Ador ENG",
+          "route": "/platform/annaador_eng",
+          "mirrorFile": "mirror/platform/annaador_eng/index.html",
+          "sourceUrl": "https://castingbridge.com/annaador_eng"
+        },
+        {
+          "id": "https://castingbridge.com/marielchledowska_eng",
+          "label": "Mariel Chledowska ENG",
+          "route": "/platform/marielchledowska_eng",
+          "mirrorFile": "mirror/platform/marielchledowska_eng/index.html",
+          "sourceUrl": "https://castingbridge.com/marielchledowska_eng"
+        },
+        {
+          "id": "https://castingbridge.com/dariapisarevaeng",
+          "label": "Daria Pisareva ENG",
+          "route": "/platform/dariapisarevaeng",
+          "mirrorFile": "mirror/platform/dariapisarevaeng/index.html",
+          "sourceUrl": "https://castingbridge.com/dariapisarevaeng"
+        },
+        {
+          "id": "https://castingbridge.com/page21410188.html",
+          "label": "Шаблон Рус",
+          "route": "/platform/page21410188.html",
+          "mirrorFile": "mirror/platform/page21410188.html",
+          "sourceUrl": "https://castingbridge.com/page21410188.html"
+        },
+        {
+          "id": "https://castingbridge.com/ibragimova",
+          "label": "YASMINA IBRAGIMOVA",
+          "route": "/platform/ibragimova",
+          "mirrorFile": "mirror/platform/ibragimova/index.html",
+          "sourceUrl": "https://castingbridge.com/ibragimova"
+        },
+        {
+          "id": "https://castingbridge.com/page21410267.html",
+          "label": "Copy of Шаблон Рус",
+          "route": "/platform/page21410267.html",
+          "mirrorFile": "mirror/platform/page21410267.html",
+          "sourceUrl": "https://castingbridge.com/page21410267.html"
+        },
+        {
+          "id": "https://castingbridge.com/alionabaranova",
+          "label": "Алена Баранова",
+          "route": "/platform/alionabaranova",
+          "mirrorFile": "mirror/platform/alionabaranova/index.html",
+          "sourceUrl": "https://castingbridge.com/alionabaranova"
+        },
+        {
+          "id": "https://castingbridge.com/alionabaranova_eng",
+          "label": "Aliona Baranova",
+          "route": "/platform/alionabaranova_eng",
+          "mirrorFile": "mirror/platform/alionabaranova_eng/index.html",
+          "sourceUrl": "https://castingbridge.com/alionabaranova_eng"
+        },
+        {
+          "id": "https://castingbridge.com/forum",
+          "label": "Casting Bridge Forum",
+          "route": "/platform/forum",
+          "mirrorFile": "mirror/platform/forum/index.html",
+          "sourceUrl": "https://castingbridge.com/forum"
+        },
+        {
+          "id": "https://castingbridge.com/sebastiensisak",
+          "label": "Sebastien Sisak",
+          "route": "/platform/sebastiensisak",
+          "mirrorFile": "mirror/platform/sebastiensisak/index.html",
+          "sourceUrl": "https://castingbridge.com/sebastiensisak"
+        },
+        {
+          "id": "https://castingbridge.com/page38420970.html",
+          "label": "Copy of Актеры и актрисы",
+          "route": "/platform/page38420970.html",
+          "mirrorFile": "mirror/platform/page38420970.html",
+          "sourceUrl": "https://castingbridge.com/page38420970.html"
+        },
+        {
+          "id": "https://castingbridge.com/page40744438.html",
+          "label": "Copy of Casting Bridge (English Version)",
+          "route": "/platform/page40744438.html",
+          "mirrorFile": "mirror/platform/page40744438.html",
+          "sourceUrl": "https://castingbridge.com/page40744438.html"
+        },
+        {
+          "id": "https://castingbridge.com/page40746896.html",
+          "label": "Copy of About Us",
+          "route": "/platform/page40746896.html",
+          "mirrorFile": "mirror/platform/page40746896.html",
+          "sourceUrl": "https://castingbridge.com/page40746896.html"
+        },
+        {
+          "id": "https://castingbridge.com/page40746980.html",
+          "label": "Copy of Headshot & Network",
+          "route": "/platform/page40746980.html",
+          "mirrorFile": "mirror/platform/page40746980.html",
+          "sourceUrl": "https://castingbridge.com/page40746980.html"
+        },
+        {
+          "id": "https://castingbridge.com/page40746985.html",
+          "label": "Copy of Casting Bridge Forum in London",
+          "route": "/platform/page40746985.html",
+          "mirrorFile": "mirror/platform/page40746985.html",
+          "sourceUrl": "https://castingbridge.com/page40746985.html"
+        },
+        {
+          "id": "https://castingbridge.com/page40753826.html",
+          "label": "Copy of Community",
+          "route": "/platform/page40753826.html",
+          "mirrorFile": "mirror/platform/page40753826.html",
+          "sourceUrl": "https://castingbridge.com/page40753826.html"
+        },
+        {
+          "id": "https://castingbridge.com/",
+          "label": "CB Platform + form",
+          "route": "/platform",
+          "mirrorFile": "mirror/platform/index.html",
+          "sourceUrl": "https://castingbridge.com/"
+        },
+        {
+          "id": "https://castingbridge.com/terms",
+          "label": "Terms of service",
+          "route": "/platform/terms",
+          "mirrorFile": "mirror/platform/terms/index.html",
+          "sourceUrl": "https://castingbridge.com/terms"
+        },
+        {
+          "id": "https://castingbridge.com/complaints",
+          "label": "Complaints & Cancellation",
+          "route": "/platform/complaints",
+          "mirrorFile": "mirror/platform/complaints/index.html",
+          "sourceUrl": "https://castingbridge.com/complaints"
+        },
+        {
+          "id": "https://castingbridge.com/refund",
+          "label": "Refund Policy",
+          "route": "/platform/refund",
+          "mirrorFile": "mirror/platform/refund/index.html",
+          "sourceUrl": "https://castingbridge.com/refund"
+        },
+        {
+          "id": "https://castingbridge.com/privacy",
+          "label": "Privacy Policy",
+          "route": "/platform/privacy",
+          "mirrorFile": "mirror/platform/privacy/index.html",
+          "sourceUrl": "https://castingbridge.com/privacy"
+        },
+        {
+          "id": "https://castingbridge.com/payment",
+          "label": "Payment",
+          "route": "/platform/payment",
+          "mirrorFile": "mirror/platform/payment/index.html",
+          "sourceUrl": "https://castingbridge.com/payment"
+        },
+        {
+          "id": "https://castingbridge.com/payment-success",
+          "label": "Payment success",
+          "route": "/platform/payment-success",
+          "mirrorFile": "mirror/platform/payment-success/index.html",
+          "sourceUrl": "https://castingbridge.com/payment-success"
+        },
+        {
+          "id": "https://castingbridge.com/fail",
+          "label": "Payment fail",
+          "route": "/platform/fail",
+          "mirrorFile": "mirror/platform/fail/index.html",
+          "sourceUrl": "https://castingbridge.com/fail"
+        },
+        {
+          "id": "https://castingbridge.com/cancel",
+          "label": "Payment cancel",
+          "route": "/platform/cancel",
+          "mirrorFile": "mirror/platform/cancel/index.html",
+          "sourceUrl": "https://castingbridge.com/cancel"
+        },
+        {
+          "id": "https://castingbridge.com/castingbridgelab",
+          "label": "Casting Bridge LAB — лаборатория международной карьеры в кино",
+          "route": "/platform/castingbridgelab",
+          "mirrorFile": "mirror/platform/castingbridgelab/index.html",
+          "sourceUrl": "https://castingbridge.com/castingbridgelab"
+        }
+      ]
+    },
+    {
+      "id": "catalog",
+      "title": "Talent Catalog (Demo)",
+      "description": "Interactive member catalog demo",
+      "pages": [
+        {
+          "id": "catalog-home",
+          "label": "Community catalog — map & profiles",
+          "route": "/catalog",
+          "mirrorFile": null,
+          "sourceUrl": null
+        }
+      ]
+    }
+  ]
+}
